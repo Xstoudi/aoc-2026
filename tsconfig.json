@@ -1,9 +1,11 @@
 {
 	"compilerOptions": {
-		"module": "ESNext",
+		"module": "NodeNext",
 		"target": "ESNext",
-		"moduleResolution": "node",
-		"lib": ["ESNext"],
+		"moduleResolution": "NodeNext",
+		"lib": [
+			"ESNext"
+		],
 		"noUnusedLocals": true,
 		"noUnusedParameters": true,
 		"isolatedModules": true,
@@ -19,6 +21,14 @@
 		"strictFunctionTypes": true,
 		"noImplicitThis": true,
 		"skipLibCheck": true,
-		"allowImportingTsExtensions": true
-	}
+		"allowImportingTsExtensions": true,
+		"noEmit": true,
+		"erasableSyntaxOnly": true,
+		"types": [
+			"node"
+		]
+	},
+	"include": [
+		"src/**/*.ts"
+	]
 }
