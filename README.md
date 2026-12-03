@@ -11,6 +11,7 @@ Run `npm run typecheck` to check the TypeScript sources.
 
 * [Day 1](./src/days/day1)
 * [Day 2](./src/days/day2)
+* [Day 3](./src/days/day3)
 
 
 ```
@@ -19,9 +20,12 @@ Run `npm run typecheck` to check the TypeScript sources.
 │ Day │         Name         │ Part │   Result │ Time  │
 ├─────┼──────────────────────┼──────┼──────────┼───────┤
 │  1  │      Dusty Shed      │  1   │ 43206436 │  1ms  │
-│     │                      │  2   │ 69086280 │  1ms  │
+│     │                      │  2   │ 69086280 │  0ms  │
 ├─────┼──────────────────────┼──────┼──────────┼───────┤
 │  2  │ Fulminating Farmland │  1   │     3798 │  0ms  │
-│     │                      │  2   │     6313 │ 121ms │
+│     │                      │  2   │     6313 │ 119ms │
+├─────┼──────────────────────┼──────┼──────────┼───────┤
+│  3  │     Foggy Forest     │  1   │      320 │  2ms  │
+│     │                      │  2   │     1263 │ 60ms  │
 └─────┴──────────────────────┴──────┴──────────┴───────┘
 ```
