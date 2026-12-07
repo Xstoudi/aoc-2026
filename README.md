@@ -2,20 +2,25 @@
 
 ## Getting started
 
-Use Node.js 26.14.0 and npm 11. Install dependencies with `npm ci`.
+Use Node.js 26.14.0 and pnpm 12. Install dependencies with `pnpm install --frozen-lockfile`.
 Copy `.env.example` to `.env`, fill in `AOC_YEAR` and `AOC_SESSION`, then run
-`npm run fetch:inputs` to download your puzzle inputs.
+`pnpm run fetch:inputs` to download your puzzle inputs.
 
-Run all days with `npm start`, or a single day with `npm start -- 1`.
-Run `npm run typecheck` to check the TypeScript sources.
+Run all days with `pnpm start`, or a single day with `pnpm start 1`.
+Run `pnpm run typecheck` to check the TypeScript sources.
 
-* [Day 1](./src/days/day1)
-* [Day 2](./src/days/day2)
-* [Day 3](./src/days/day3)
+- `pnpm format:check` checks formatting with Oxfmt.
+- `pnpm format:fix` applies Oxfmt formatting.
+- `pnpm lint:check` reports lint issues with Oxlint.
+- `pnpm lint:write` applies Oxlint's automatic fixes.
+- `pnpm check` runs the formatting, lint, and TypeScript checks.
 
+- [Day 1](./src/days/day1)
+- [Day 2](./src/days/day2)
+- [Day 3](./src/days/day3)
 
 ```
-               🎄 Advent of Code 2026 🎄                
+               🎄 Advent of Code 2026 🎄
 ┌─────┬──────────────────────┬──────┬──────────┬───────┐
 │ Day │         Name         │ Part │   Result │ Time  │
 ├─────┼──────────────────────┼──────┼──────────┼───────┤

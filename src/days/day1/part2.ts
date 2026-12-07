@@ -1,6 +1,6 @@
 export default function part2(values: string[]) {
 	const counters = new Map<string, number>()
-	for(let i = 0; i < values.length; i++) {
+	for (let i = 0; i < values.length; i++) {
 		counters.set(values[i], (counters.get(values[i]) ?? 0) + 1)
 	}
 

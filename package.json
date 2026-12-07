@@ -6,10 +6,12 @@
 	"scripts": {
 		"fetch:inputs": "node --env-file .env ./src/scripts/fetch-inputs.ts",
 		"start": "node ./src/main.ts",
-		"format": "npx @biomejs/biome format --write",
-		"lint": "npx @biomejs/biome format --write",
-		"check": "npx @biomejs/biome check --write",
-		"typecheck": "tsc"
+		"format:check": "oxfmt --check",
+		"format:fix": "oxfmt --write",
+		"lint:check": "oxlint",
+		"lint:write": "oxlint --fix",
+		"typecheck": "tsc",
+		"check": "pnpm run format:check && pnpm run lint:check && pnpm run typecheck"
 	},
 	"repository": {
 		"type": "git",
@@ -20,10 +22,11 @@
 	"license": "MIT",
 	"type": "module",
 	"devDependencies": {
-		"@biomejs/biome": "2.3.8",
 		"@types/node": "^26.0.0",
-		"typescript": "^7.0.0",
-		"ky": "^1.14.0"
+		"ky": "^1.14.0",
+		"oxfmt": "^0.81.0",
+		"oxlint": "^1.96.0",
+		"typescript": "^7.0.0"
 	},
 	"dependencies": {
 		"console-table-printer": "^2.15.0"

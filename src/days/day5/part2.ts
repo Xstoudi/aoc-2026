@@ -20,7 +20,7 @@ export default function part2(lines: string[]) {
 				return {
 					button,
 					callback: (value: number) =>
-						parseInt(String(value).slice(0, -1) || 0, 10),
+						parseInt(String(value).slice(0, -1) || '0', 10),
 				}
 			}
 			if (button === 'oct') {

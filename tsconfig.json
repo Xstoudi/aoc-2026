@@ -3,9 +3,7 @@
 		"module": "NodeNext",
 		"target": "ESNext",
 		"moduleResolution": "NodeNext",
-		"lib": [
-			"ESNext"
-		],
+		"lib": ["ESNext"],
 		"noUnusedLocals": true,
 		"noUnusedParameters": true,
 		"isolatedModules": true,
@@ -24,11 +22,7 @@
 		"allowImportingTsExtensions": true,
 		"noEmit": true,
 		"erasableSyntaxOnly": true,
-		"types": [
-			"node"
-		]
+		"types": ["node"]
 	},
-	"include": [
-		"src/**/*.ts"
-	]
+	"include": ["src/**/*.ts"]
 }
