@@ -19,28 +19,34 @@ export default function part2(lines: string[]) {
 	const visited = new Set([cornerId])
 
 	for (let i = 1; i < size; i++) {
-		const cell = graph
-			.get(grid[0][i - 1])
-			?.values()
-			.find(
-				(neighbor) => !visited.has(neighbor) && graph.get(neighbor)?.size < 4,
-			)
+		const cell =
+			graph
+				.get(grid[0][i - 1])
+				?.values()
+				.find((neighbor) => {
+					const connections = graph.get(neighbor)
+					return (
+						!visited.has(neighbor) &&
+						connections !== undefined &&
+						connections.size < 4
+					)
+				}) ?? throwIt(`No border cell found at (0, ${i})`)
+
 		grid[0][i] = cell
 		visited.add(cell)
 	}
 
 	for (let x = 1; x < size; x++) {
 		for (let y = 0; y < size; y++) {
-			grid[x][y] = graph
-				.get(grid[x - 1][y])
-				.values()
-				.find((item) => {
-					if (!visited.has(item)) {
-						visited.add(item)
-						return true
-					}
-					return false
-				})
+			const cell =
+				graph
+					.get(grid[x - 1][y])
+					?.values()
+					.find((neighbor) => !visited.has(neighbor)) ??
+				throwIt(`No cell found at (${x}, ${y})`)
+
+			grid[x][y] = cell
+			visited.add(cell)
 		}
 	}
 
